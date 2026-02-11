@@ -12,6 +12,10 @@ Small, composable skills for Angular, .NET, and Flutter upgrade/dependency workf
 | dotnet-packages-upgrade | Safe NuGet upgrade workflow with restore/build/test gates. | `skills/dotnet-packages-upgrade/scripts/run.sh --dry-run` |
 | flutter-upgrade | Flutter SDK upgrade workflow with migration-aware verification. | `skills/flutter-upgrade/scripts/run.sh --dry-run` |
 | flutter-deps-upgrade | `pub outdated/upgrade` workflow with analysis/test gates. | `skills/flutter-deps-upgrade/scripts/run.sh --dry-run` |
+| flutter-fix-and-verify | Daily one-command fix/format/analyze/test workflow for quick green-branch checks. | `skills/flutter-fix-and-verify/scripts/run.sh --verify-only` |
+| flutter-feature-bootstrap | Scaffold a new feature module with starter folders/files/tests. | `skills/flutter-feature-bootstrap/scripts/run.sh --dry-run --feature=checkout` |
+| flutter-test-focus | Prioritize changed tests first, then optional full-suite run for faster feedback. | `skills/flutter-test-focus/scripts/run.sh --dry-run` |
+| flutter-release-readiness | Pre-release checks for changelog/version hygiene + analyze/test/build smoke gates. | `skills/flutter-release-readiness/scripts/run.sh --verify-only --ci` |
 
 ## Common flags
 
